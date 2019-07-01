@@ -1,10 +1,14 @@
 Feature Comparison between official (MMO) and Private Server (PS)
   
+## Legend
 
-|Legend|✔️|🚫|⛅️|🔬|
-|---|---|---|---|---|
-||has feature|does not have feature|implemented by untested mod|needs investigation|
+|Legend|Description|Legend|Description|
+|---|---|---|---|
+|✔️|has feature|(✔️)|partial implementation|
+|🚫|does not have feature|⛅️|implemented by untested mod|
+|🔬|needs investigation|
 
+## Features
 
 |Feature|MMO|PS|MOD|Comment|
 |-------|:-:|:-:|---|---|
@@ -16,7 +20,7 @@ Feature Comparison between official (MMO) and Private Server (PS)
 |Overview Stats|✔️|🚫|||requires implementing specific endpoints
 |Leaderboards|✔️|🔬|||
 |Market|✔️|🔬|[screepsmod-market]| Is this an alternate code, or the same as official?|
-|Room History|✔️|(✔️)|[screepsmod-history]|Warning: Currently with AWS mode this produces a lot of PUT requests, this can easily become very expensive. For that reason, AWS mode is currently not recommended| 
+|Room History|✔️|✔️|[screepsmod-history]|Warning: Currently with AWS mode this produces a lot of PUT requests, this can easily become very expensive. For that reason, AWS mode is currently not recommended| 
 ## Endpoints
 |Feature|MMO|PS|MOD|Comment|
 |-------|:-:|:-:|---|---|
