@@ -21,8 +21,8 @@ Feature Comparison between official (MMO) and Private Server (PS)
 |Leaderboards|✔️|🔬|||
 |Market|✔️|🔬|[screepsmod-market]| Is this an alternate code, or the same as official?|
 |Room History|✔️|✔️|[screepsmod-history]|Warning: Currently with AWS mode this produces a lot of PUT requests, this can easily become very expensive. For that reason, AWS mode is currently not recommended| 
-|Authentication|✔️|✔️|[screepsmod-auth]||
-|Database|✔️|✔️|screepsmod-mongo|Replace LokiJS with MongoDB and Redis, loki should not be used for public private servers, official runs with mongo and redis|
+|Authentication|✔️|✔️|[screepsmod-auth]|This adds user/pass auth to the screeps private server|
+|Database|✔️|✔️|[screepsmod-mongo]|Replace LokiJS with MongoDB and Redis, loki should not be used for public private servers, official runs with mongo and redis|
 
 ## Endpoints
 |Feature|MMO|PS|MOD|Comment|
