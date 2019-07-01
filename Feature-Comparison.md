@@ -11,14 +11,26 @@ Feature Comparison between official (MMO) and Private Server (PS)
 |Creep convoys|✔️|🚫||logic for convoys needs to be implemented|
 |Power Banks|✔️|🚫||could probably be added to screeps-admin-utils|
 |Sharding|✔️|🚫||ags131 is working on something|
-|Dynamic CPU|✔️|⛅️|[screepsmod-gcltocpu](https://github.com/ScreepsMods/screepsmod-gcltocpu)|Untested|
+|Dynamic CPU|✔️|⛅️|[screepsmod-gcltocpu]|Untested|
 |Room Overview Stats|✔️|🚫|||requires implementing specific endpoints
 |Overview Stats|✔️|🚫|||requires implementing specific endpoints
 |Leaderboards|✔️|🔬|||
-|Market|✔️|🔬|||
-  
+|Market|✔️|🔬|[screepsmod-market]| Is this an alternate code, or the same as official?|
+|Room History|✔️|(✔️)|[screepsmod-history]|Warning: Currently with AWS mode this produces a lot of PUT requests, this can easily become very expensive. For that reason, AWS mode is currently not recommended| 
+## Endpoints
+|Feature|MMO|PS|MOD|Comment|
+|-------|:-:|:-:|---|---|
+|Experimental PVP endpoint|✔️|✔️|[screepsmod-admin-utils]|GET /api/experimental/pvp| 
+|Server Performance|🚫|✔️|[screepsmod-admin-utils]|GET /stats|
+|Dynamic World Start Room|✔️|✔️|[screepsmod-admin-utils]|GET /api/user/world-start-room|
+
 Template for new feature
 >|Feature|✔️|🚫|||
+
+[screepsmod-admin-utils]: https://github.com/ScreepsMods/screepsmod-admin-utils
+[screepsmod-history]: https://github.com/ScreepsMods/screepsmod-history
+[screepsmod-gcltocpu]: https://github.com/ScreepsMods/screepsmod-gcltocpu
+[screepsmod-market]: https://github.com/ScreepsMods/screepsmod-market
 
 ### A better launcher for Screeps private servers
 https://github.com/screepers/screeps-launcher
